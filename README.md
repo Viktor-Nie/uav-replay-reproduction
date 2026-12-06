@@ -13,6 +13,12 @@ The graph connects each monitoring rule to its parameters and the flight observa
 
 The [companion index](companions/README.md) lists all 24 archives by experiment and identifies the ones that require an upstream flight log. The [follow-up results](supplementary/Follow_up_results.zip) also include quantity checks, language baselines, monitor comparisons and replay summaries.
 
+## Source review
+
+For the 19 Chinese texts, the author reports personally reading each original source and independently assessing each item during the final review.
+
+The [study archive](software/frozen-study.zip) also documents the earlier review stages. See `research/ablation/source_review_19.csv` for the preliminary assessments and `data/annotation/source_fidelity_19_human_reviewed.csv` for the judgments of reviewers A and B and adjudicator C.
+
 ## Reproduction
 
 Use Python 3.11 or later. From the root of a fresh clone, extract the [study software and inputs](software/frozen-study.zip), install the pinned dependencies, and run the core checks:
