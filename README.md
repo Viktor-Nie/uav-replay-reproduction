@@ -19,6 +19,8 @@ For the 19 Chinese texts, the author reports personally reading each original so
 
 The [study archive](software/frozen-study.zip) also documents the earlier review stages. See `research/ablation/source_review_19.csv` for the preliminary assessments and `data/annotation/source_fidelity_19_human_reviewed.csv` for the judgments of reviewers A and B and adjudicator C.
 
+The author designed the 12 synthetic test trajectories, including the timestamps and speed values. The [archived study package](https://github.com/Viktor-Nie/uav-replay-reproduction/blob/5fbac17a810f850b6c1c64332231830843f36c37/software/frozen-study.zip) documents the attribution correction, preliminary checks and original checksums in `TRACE_DESIGN.txt`.
+
 ## Reproduction
 
 Use Python 3.11 or later. From the root of a fresh clone, extract the [study software and inputs](software/frozen-study.zip), install the pinned dependencies, and run the core checks:
