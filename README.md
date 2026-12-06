@@ -1,6 +1,6 @@
 # A role-aware knowledge graph for tracing UAV flight-log replay
 
-This is a working copy of the [published study materials](https://github.com/Viktor-Nie/uav-replay-graph/tree/b8c89be10f57b0c661571cdd6f11950a0b3bd40d). It includes the data, code and 24 companion archives for reproducing the paper. The external replay audit needs one additional [source bundle](companions/README.md#trace-a-replay-event-to-the-log).
+The graph connects each monitoring rule to its parameters and the flight observations used in replay. This repository contains the study inputs, implementation and results. See the [companion index](companions/README.md) for the data needed to reproduce each experiment.
 
 ## Data by figure and table
 
