@@ -19,7 +19,9 @@ The [companion index](companions/README.md) lists all 24 archives by experiment 
 
 ## Source review
 
-For the 19 Chinese texts, the author reports personally reading each original source and independently assessing each item during the final review.
+The author reports reading all 19 original Chinese texts and making an independent judgment on each without consulting the preliminary results during final review.
+
+**Author clarification.** The author reports preparing the 19 preliminary assessments, the four reference formulas (C01–C04) and the three associated review and calculation files by hand. The archived records attribute preliminary work to AI. The author describes those labels as test entries.
 
 The [study archive](software/frozen-study.zip) also documents the earlier review stages. See `research/ablation/source_review_19.csv` for the preliminary assessments and `data/annotation/source_fidelity_19_human_reviewed.csv` for the judgments of reviewers A and B and adjudicator C.
 
