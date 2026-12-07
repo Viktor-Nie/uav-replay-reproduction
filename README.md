@@ -2,6 +2,10 @@
 
 The graph connects each monitoring rule to its parameters and the flight observations used in replay. This repository contains the study inputs, implementation and results. See the [companion index](companions/README.md) for the data needed to reproduce each experiment.
 
+## Current downloads
+
+Download the [study software and inputs](software/frozen-study.zip), [24 companion archives](companions/README.md) and [follow-up results](supplementary/Follow_up_results.zip) from this revision. The 12 synthetic trajectories are in `data/monitor/original_12/` inside the study ZIP. The source review section below links to the earlier attribution record.
+
 ## Data by figure and table
 
 | Paper result | Files |
