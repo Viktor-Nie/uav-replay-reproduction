@@ -14,10 +14,9 @@ For the speed-recovery example in Figure 9, start with the first archive below. 
 | [Native-time sensitivity](native_time_sensitivity.zip) | Compares the recorded 81 replay attempts and their obligation signatures. The independent evaluator needs diagnostic traces rebuilt from the raw logs. |
 | [External replay event provenance](KBS_external_lineage.zip) | Traces events to observations for PX4 Flight Review, IDF_DS and INSANE using the inputs listed for each route. |
 
-Only this audit requires the original Git checkout. Download the [source bundle](https://github.com/Viktor-Nie/uav-replay-reproduction/blob/5fbac17a810f850b6c1c64332231830843f36c37/software/lineage-source.bundle) to `software/lineage-source.bundle`, or restore it from a full clone with the first command below. The second command creates the checkout used by the audit.
+The external replay event provenance audit uses the exact source checkout recorded in its receipt. The [source bundle](../software/lineage-source.bundle) is included in this revision. If downloading the bundle individually, save it at `software/lineage-source.bundle`. Run the command below from the repository root.
 
 ```sh
-git restore --source=5fbac17a810f850b6c1c64332231830843f36c37 --worktree -- software/lineage-source.bundle
 git clone --config core.autocrlf=false --branch study software/lineage-source.bundle work/lineage
 ```
 
